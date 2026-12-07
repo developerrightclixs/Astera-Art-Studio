@@ -163,11 +163,10 @@ window.ASTERA_BOOKING = {
 
   /* ------------------------------------------------------------- Private Lessons (no payment) */
   privateLessonTypes: [
-    'Acrylic painting',
-    'Watercolour',
-    'Drawing & sketching',
-    'Kids one-on-one art lesson',
-    'Portfolio preparation',
-    'Not sure yet — help me choose'
+    'One-on-one painting lessons',
+    'Drawing',
+    'Kids one-on-one art lessons',
+    'Private paint parties',
+    'Other'
   ]
 };

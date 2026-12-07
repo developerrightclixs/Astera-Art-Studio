@@ -2,3 +2,6 @@
 reference/chrome-qa/
 reference/cdp-profile/
 .qa-page.html
+
+dist/
+wordpress/
